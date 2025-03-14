@@ -1,0 +1,2 @@
+Sovelluksen rakenne
+Sovellus on Pyhton 3.12 -versiolla kirjoitettu PySide6-sovellus. Se on muutettu ajettavaksi tiedostoksi PyInstaller-ohjelmalla ja siitä on tehty NSIS-asennuspaketti. Sovelluksen lähdekoodi on tallennettu tähän repositoriioon. Mukana ovat myös PyInstallerin ja NSIS:n konfiguraatiotiedostot. Lähdekoodi koostuu seuraavista tiedostoista ja hakemistoista:
