@@ -48,3 +48,4 @@ coll = COLLECT(
 )
 
 ```
+Konfiguraatiotiedostossa olevaan `datas`-listaan tarvittavat lisätiedostot, kuten asetustiedostot jne. Tiedostot saadaan myös poistettua Python-konsolin lopullisesta versiosta.
