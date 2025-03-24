@@ -58,6 +58,7 @@ PyInstaller-ohjelman dokumentaation mukaan resurssit, kuten kuva- ja äänitiedo
 
 Sovellus ei kuitenkaan aina osaa hakea tiedostoja `_internal`-kansiosta. Autolainaussovelluksen kuva- ja äänikansiot kopioidaan enne lopullista jakelupaketin tekoa sovelluksen kansioon, joka on hallintasovelluksessa `dist\administrative`. Myös `settings.json`-tiedoston voi kopioida, jolloin sovelluksessa on oletusarvot sisältävä asetustiedosto valmiina. 
 
+# Asennusohjelman rakentaminen
+Sovelluksen asentaminen tapahtuu **NSIS**-ohjelman avulla. Repositoriossa on `template.nsi`-skripti, joka sisältää tarvittavat tiedot varsinaisen asennusskriptin rakentamiseen. Varsinainen asennusskripti on `administative.nsi`. Asiakasohjelman repositoriossa on vastaava asennuskriptit.
 
-
-![explorer_lrxbjAxxqK](https://github.com/user-attachments/assets/b33a4c89-8a4a-4aa5-acaa-100e7032a100)
+Asennusskriptit käännetään asennusohjelmaksi joko NSIS-ohjelmassa valitsemalla **Compile NSI scripts**. Sovellukselle voi myös tehdä yksinkertaisen asennuspaketin kopioimalla repositorion `dist\administrative`-hakemiston sisällön ja tekemällä siitä **zip**-pakatun tiedoston ja käyttämällä NSIS-ohjelman toimintoa `Installer based on.ZIP file`.
