@@ -61,6 +61,7 @@ GRANT SELECT ON TABLE public.autoittain TO autolainaus;
 GRANT ALL ON TABLE public.autoittain TO postgres;
 
 ```
+# VAPAANA:
 ```sql
 -- View: public.vapaana
 
