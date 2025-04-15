@@ -61,5 +61,29 @@ GRANT SELECT ON TABLE public.autoittain TO autolainaus;
 GRANT ALL ON TABLE public.autoittain TO postgres;
 
 ```
+```sql
+-- View: public.vapaana
+
+-- DROP VIEW public.vapaana;
+
+CREATE VIEW public.vapaana
+AS
+   SELECT rekisterinumero,
+    merkki,
+    malli,
+    automaatti,
+    henkilomaara
+   FROM auto
+   WHERE auto.kaytettavissa = TRUE AND NOT (rekisterinumero::text IN ( SELECT ajossa.rekisterinumero
+           FROM ajossa))
+   ORDER BY rekisterinumero;
+
+ALTER TABLE public.vapaana
+    OWNER TO postgres;
+
+GRANT SELECT ON TABLE public.vapaana TO autolainaus;
+GRANT ALL ON TABLE public.vapaana TO postgres;
+```
+
 ![javaw_ZEXnEmTYMN](https://github.com/user-attachments/assets/89fbfb96-29a9-41bf-badd-fcc06c5e041f)
 
