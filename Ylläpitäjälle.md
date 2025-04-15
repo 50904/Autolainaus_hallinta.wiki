@@ -61,3 +61,4 @@ GRANT SELECT ON TABLE public.autoittain TO autolainaus;
 GRANT ALL ON TABLE public.autoittain TO postgres;
 
 ```
+![javaw_ZEXnEmTYMN](https://github.com/user-attachments/assets/1b545dff-1ebd-4c16-984c-44652bc68ce5)
