@@ -89,6 +89,6 @@ GRANT ALL ON TABLE public.vapaana TO postgres;
 ![javaw_ZEXnEmTYMN](https://github.com/user-attachments/assets/89fbfb96-29a9-41bf-badd-fcc06c5e041f)
 
 # Toimenpiteet käyttöliittymän asennuksen jälkeen.
-Kun sovellus on asennettu joko asennusohjelman avulla ja pakatusta tiedostosta, käyttöjälle on annettava oikeudet asennustiedostoon ``settings.json` ja auton kuvaan `currentCar.png` Jos asennus tehdään `Program Files`-hakemistoon käyttöoikeusmuutos tarvitaan. Jos asennus tehdään käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivtystä ei tarvita.
+Kun sovellus on asennettu joko asennusohjelman avulla ja pakatusta tiedostosta, käyttöjälle on annettava oikeudet asennustiedostoon `settings.json` ja auton kuvaan `currentCar.png` Jos asennus tehdään `Program Files`-hakemistoon käyttöoikeusmuutos tarvitaan. Jos asennus tehdään käyttäjän profiiliin kuuluvaan hakemistoon oikeuspäivtystä ei tarvita.
 
 
