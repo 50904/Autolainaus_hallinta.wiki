@@ -113,3 +113,9 @@ CREATE TABLE IF NOT EXISTS public.siirto
 ALTER TABLE IF EXISTS public.siirto
     OWNER to postgres;
 ```
+Näkymän tiedot saadaan kopioitua tähän tauluunb seuraavan SQL-skriptin avulla:
+
+```sql
+INSERT INTO public.siirto (SELECT * FROM public.ajopaivakirja)
+```
+Taulun tiedot saadaan vietyä `csv`-tiedostoon PGAdmin ohjelman `Tools - Export`-toiminno avulla. 
